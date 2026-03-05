@@ -48,14 +48,5 @@ Dinamik Arayüz: Kullanıcı paneli, kişinin rolüne göre şekillenir (Örn: M
 
 Kalıcı Kayıt: Yapılan tüm işlemler ve atanan görevler SQLite üzerinde kalıcı olarak saklanır.
 
-**Kurulum ve Çalıştırma
-Depoyu klonlayın: git clone https://github.com/kullaniciadi/GuardMission.git
-
-Proje dizinine gidin: cd GuardMission
-
-Bağımlılıkları geri yükleyin: dotnet restore
-
-Projeyi çalıştırın: dotnet run
-
 **Geliştirici Notu
 Bu çalışma, bir yazılımın sadece "çalışması" değil; aynı zamanda güvenli, ölçeklenebilir ve kurumsal iş kurallarına uygun olması gerektiği felsefesiyle geliştirilmiştir. Veri yönetiminin, stratejik karar verme süreçlerindeki önemini teknik bir uygulama ile kanıtlamayı amaçlar.
